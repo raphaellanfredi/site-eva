@@ -1,0 +1,77 @@
+import { Button } from "@/components/ui/button";
+import { Check } from "lucide-react";
+import heroImage from "@assets/generated_images/3d_minimal_floating_card_ui_for_eva_inteligência_hero_section.png";
+
+export function Hero() {
+  return (
+    <section className="relative min-h-[90vh] w-full overflow-hidden bg-white pt-20 pb-16 lg:pt-32">
+      {/* Background Glow */}
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-gradient-glow-hero opacity-60 blur-3xl -z-10 pointer-events-none" />
+
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="grid gap-12 lg:grid-cols-2 lg:gap-8 items-center">
+          
+          {/* Left Column: Content */}
+          <div className="flex flex-col justify-center space-y-8">
+            <div className="space-y-6">
+              <h1 className="text-4xl font-bold tracking-tight text-[#050816] sm:text-5xl xl:text-6xl text-balance leading-[1.1]">
+                O primeiro agente de IA profissional para o seu atendimento
+              </h1>
+              <p className="max-w-[600px] text-lg text-[#3B3B4F] md:text-xl leading-relaxed text-balance">
+                A Eva coloca uma IA realmente inteligente na linha de frente do seu WhatsApp, Instagram e site — criando um funil de atendimento e vendas padrão Amazon, sem você precisar programar nada.
+              </p>
+            </div>
+
+            <ul className="space-y-4 text-[#3B3B4F]">
+              <li className="flex items-center gap-3">
+                <div className="flex h-6 w-6 items-center justify-center rounded-full bg-[#F7F7FB] text-[#FF1CF7]">
+                  <Check className="h-4 w-4" />
+                </div>
+                <span className="font-medium">Funil de atendimento pronto em 3 etapas</span>
+              </li>
+              <li className="flex items-center gap-3">
+                <div className="flex h-6 w-6 items-center justify-center rounded-full bg-[#F7F7FB] text-[#FF1CF7]">
+                  <Check className="h-4 w-4" />
+                </div>
+                <span className="font-medium">Omnichannel: WhatsApp, Instagram e site</span>
+              </li>
+              <li className="flex items-center gap-3">
+                <div className="flex h-6 w-6 items-center justify-center rounded-full bg-[#F7F7FB] text-[#FF1CF7]">
+                  <Check className="h-4 w-4" />
+                </div>
+                <span className="font-medium">Setup que paga o seu CAC</span>
+              </li>
+            </ul>
+
+            <div className="flex flex-col sm:flex-row gap-4 pt-4">
+              <Button 
+                className="h-12 rounded-full bg-gradient-eva-primary px-8 text-base font-semibold text-white shadow-lg transition-transform hover:-translate-y-1 hover:shadow-xl"
+              >
+                Agendar uma demonstração
+              </Button>
+              <Button 
+                variant="outline" 
+                className="h-12 rounded-full border-gray-200 px-8 text-base font-medium text-[#3B3B4F] hover:bg-gray-50"
+              >
+                Ver planos e setups
+              </Button>
+            </div>
+          </div>
+
+          {/* Right Column: 3D Visual */}
+          <div className="relative flex justify-center lg:justify-end">
+            <div className="relative w-full max-w-[600px] aspect-square animate-in fade-in zoom-in duration-1000">
+               <img 
+                src={heroImage} 
+                alt="Eva UI Interface" 
+                className="w-full h-full object-contain drop-shadow-2xl transform transition-transform hover:scale-[1.02] duration-500"
+              />
+              {/* Simulated Floating Elements if image doesn't have them baked in perfectly, but image generation should handle it */}
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  );
+}
