@@ -3,7 +3,7 @@ import { CheckCircle2 } from "lucide-react";
 export function Security() {
   const items = [
     "Infraestrutura com padrões de segurança corporativa.",
-    "Fluxos validados em dezenas de operações reais.",
+    "Fluxos validados em centenas de operações reais.",
     "Setup guiado em 3 etapas para evitar qualquer sensação de amadorismo.",
     "Suporte humano + IA para não deixar você travado."
   ];

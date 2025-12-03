@@ -4,9 +4,9 @@ import { Check } from "lucide-react";
 export function CTA() {
   const bullets = [
     "Setup de implantação para tirar o peso da configuração do seu time",
-    "Eva One como base do seu MRR previsível",
-    "Upsells como Prospecção Infinita para acelerar o ROI",
-    "Clube de clientes (Eva Club) com 50% de desconto em novos módulos"
+    "Eva One atende, qualifica e agenda seus compromissos 24 horas por dia.",
+    "Ferramentas como a Prospecção Infinita para acelerar suas vendas.",
+    "Membros do Eva Club possuem 50% de desconto em todos os produtos."
   ];
 
   return (
@@ -17,7 +17,7 @@ export function CTA() {
           {/* Content */}
           <div className="relative z-10 max-w-4xl mx-auto text-center">
             <h2 className="text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl mb-10 leading-tight">
-              Comece com um Setup que paga seu CAC e expanda com a Eva Club
+              Comece com um setup que entrega sua IA pronta em 7 dias.
             </h2>
 
             <div className="grid gap-x-8 gap-y-4 sm:grid-cols-2 text-left max-w-3xl mx-auto mb-12">
@@ -33,13 +33,15 @@ export function CTA() {
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button 
-                className="h-14 rounded-full bg-white text-[#050816] hover:bg-gray-100 px-8 text-lg font-bold shadow-lg hover:shadow-xl transition-all"
+                className="h-14 rounded-full bg-white text-[#050816] hover:bg-gray-100 px-8 text-lg font-bold shadow-lg hover:shadow-xl transition-all w-full sm:w-auto"
+                onClick={() => window.location.href = "https://wa.me/5511961163777"}
               >
                 Agendar conversa com o time
               </Button>
               <Button 
                 variant="outline" 
-                className="h-14 rounded-full border-white/30 bg-white/10 text-white hover:bg-white/20 px-8 text-lg font-medium backdrop-blur-sm"
+                className="h-14 rounded-full border-white/30 bg-white/10 text-white hover:bg-white/20 px-8 text-lg font-medium backdrop-blur-sm w-full sm:w-auto"
+                onClick={() => window.location.href = "/apresentacao_eva.pdf"}
               >
                 Baixar apresentação completa
               </Button>

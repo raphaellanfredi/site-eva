@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Check } from "lucide-react";
 import heroImage from "@assets/generated_images/3d_minimal_floating_card_ui_for_eva_inteligência_hero_section.png";
+import { Link } from "wouter";
 
 export function Hero() {
   return (
@@ -39,22 +40,25 @@ export function Hero() {
                 <div className="flex h-6 w-6 items-center justify-center rounded-full bg-[#F7F7FB] text-[#FF1CF7]">
                   <Check className="h-4 w-4" />
                 </div>
-                <span className="font-medium">Setup que paga o seu CAC</span>
+                <span className="font-medium">Recupere o controle em 7 dias</span>
               </li>
             </ul>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
               <Button 
-                className="h-12 rounded-full bg-gradient-eva-primary px-8 text-base font-semibold text-white shadow-lg transition-transform hover:-translate-y-1 hover:shadow-xl"
+                className="h-14 rounded-full bg-gradient-eva-primary px-8 text-base font-semibold text-white shadow-lg transition-transform hover:-translate-y-1 hover:shadow-xl w-full sm:w-auto"
+                onClick={() => window.location.href = "https://wa.me/5511961163777"}
               >
                 Agendar uma demonstração
               </Button>
-              <Button 
-                variant="outline" 
-                className="h-12 rounded-full border-gray-200 px-8 text-base font-medium text-[#3B3B4F] hover:bg-gray-50"
-              >
-                Ver planos e setups
-              </Button>
+              <Link href="/plans">
+                <Button 
+                  variant="outline" 
+                  className="h-14 rounded-full border-gray-200 px-8 text-base font-medium text-[#3B3B4F] hover:bg-gray-50 w-full sm:w-auto"
+                >
+                  Ver planos e setups
+                </Button>
+              </Link>
             </div>
           </div>
 
