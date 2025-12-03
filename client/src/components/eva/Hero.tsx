@@ -9,8 +9,8 @@ export function Hero() {
       {/* Background Glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-gradient-glow-hero opacity-60 blur-3xl -z-10 pointer-events-none" />
 
-      <div className="container mx-auto px-4 md:px-6">
-        <div className="grid gap-12 lg:grid-cols-2 lg:gap-8 items-center">
+      <div className="container mx-auto px-4 md:px-6 max-w-6xl">
+        <div className="grid gap-8 lg:grid-cols-2 lg:gap-10 items-center justify-between">
           
           {/* Left Column: Content */}
           <div className="flex flex-col justify-center space-y-8">

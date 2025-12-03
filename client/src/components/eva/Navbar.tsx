@@ -29,7 +29,7 @@ export function Navbar() {
         </div>
 
         <div className="flex items-center gap-4">
-          <a href="#" className="hidden md:block text-sm font-medium text-[#3B3B4F] hover:text-[#FF1CF7] transition-colors">
+          <a href="https://app.evainteligencia.com.br/" className="hidden md:block text-sm font-medium text-[#3B3B4F] hover:text-[#FF1CF7] transition-colors">
             Login
           </a>
           <Button 
