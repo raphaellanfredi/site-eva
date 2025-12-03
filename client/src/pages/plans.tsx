@@ -203,7 +203,7 @@ export default function Plans() {
                         ? "bg-gradient-to-r from-[#FF1CF7] to-[#FF8A3C] text-white hover:shadow-[#FF1CF7]/25 hover:brightness-110" 
                         : "bg-[#050816] text-white hover:bg-[#3B3B4F]"
                     }`}
-                    onClick={() => window.location.href = "https://wa.me/5511961163777"}
+                    onClick={() => window.open("https://wa.me/5511961163777", "_blank")}
                   >
                     Contratar {plan.name}
                   </Button>
@@ -219,7 +219,7 @@ export default function Plans() {
             <Button 
               variant="outline" 
               className="h-12 rounded-full px-8 border-gray-200 text-[#050816] hover:bg-gray-50"
-              onClick={() => window.location.href = "https://wa.me/5511961163777"}
+              onClick={() => window.open("https://wa.me/5511961163777", "_blank")}
             >
               Falar com um especialista
             </Button>

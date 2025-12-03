@@ -12,7 +12,6 @@ export function Navbar() {
         <Link href="/">
           <a className="flex items-center gap-3 group">
             <img src={logo} alt="Eva Logo" className="h-10 w-10 object-contain transition-transform group-hover:scale-105" />
-            <span className="text-xl font-bold tracking-tight text-[#050816]">Eva Inteligência</span>
           </a>
         </Link>
 
@@ -24,7 +23,7 @@ export function Navbar() {
           <a href="#" className="hover:text-[#FF1CF7] transition-colors">Soluções</a>
           <Link href="/plans">
             <a className={`transition-colors ${location === "/plans" ? "text-[#FF1CF7]" : "hover:text-[#FF1CF7]"}`}>
-              Planos e Preços
+              Preços
             </a>
           </Link>
         </div>
@@ -35,7 +34,7 @@ export function Navbar() {
           </a>
           <Button 
             className="hidden md:flex bg-[#050816] text-white hover:bg-[#3B3B4F] rounded-full px-6"
-            onClick={() => window.location.href = "https://wa.me/5511961163777"}
+            onClick={() => window.open("https://wa.me/5511961163777", "_blank")}
           >
             Agendar Demo
           </Button>

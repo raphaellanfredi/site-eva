@@ -34,14 +34,14 @@ export function CTA() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button 
                 className="h-14 rounded-full bg-white text-[#050816] hover:bg-gray-100 px-8 text-lg font-bold shadow-lg hover:shadow-xl transition-all w-full sm:w-auto"
-                onClick={() => window.location.href = "https://wa.me/5511961163777"}
+                onClick={() => window.open("https://wa.me/5511961163777", "_blank")}
               >
                 Agendar conversa com o time
               </Button>
               <Button 
                 variant="outline" 
                 className="h-14 rounded-full border-white/30 bg-white/10 text-white hover:bg-white/20 px-8 text-lg font-medium backdrop-blur-sm w-full sm:w-auto"
-                onClick={() => window.location.href = "/apresentacao_eva.pdf"}
+                onClick={() => window.open("/apresentacao_eva.pdf", "_blank")}
               >
                 Baixar apresentação completa
               </Button>

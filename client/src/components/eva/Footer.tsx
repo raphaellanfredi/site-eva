@@ -11,7 +11,10 @@ export function Footer() {
           <div className="space-y-4">
             <div className="flex items-center gap-2">
               <img src={logo} alt="Eva Logo" className="h-8 w-8 object-contain" />
-              <span className="text-lg font-bold tracking-tight text-[#050816]">Eva Inteligência</span>
+            </div>
+            <div className="space-y-2 text-sm text-[#6E6E80] max-w-[200px]">
+              <p>Seu primeiro agente de IA profissional.</p>
+              <p>Controle, Perfeição e Confiança para o seu negócio.</p>
             </div>
             <div className="flex gap-4 text-[#6E6E80]">
               <a href="#" className="hover:text-[#FF1CF7] transition-colors"><Linkedin className="h-5 w-5" /></a>

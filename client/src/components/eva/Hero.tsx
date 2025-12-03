@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Check } from "lucide-react";
-import heroImage from "@assets/generated_images/3d_minimal_floating_card_ui_for_eva_inteligência_hero_section.png";
+import heroImage from "@assets/generated_images/businesswoman_feeling_free_with_automated_social_media_icons.png";
 import { Link } from "wouter";
 
 export function Hero() {
@@ -47,7 +47,7 @@ export function Hero() {
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
               <Button 
                 className="h-14 rounded-full bg-gradient-eva-primary px-8 text-base font-semibold text-white shadow-lg transition-transform hover:-translate-y-1 hover:shadow-xl w-full sm:w-auto"
-                onClick={() => window.location.href = "https://wa.me/5511961163777"}
+                onClick={() => window.open("https://wa.me/5511961163777", "_blank")}
               >
                 Agendar uma demonstração
               </Button>
@@ -67,10 +67,9 @@ export function Hero() {
             <div className="relative w-full max-w-[600px] aspect-square animate-in fade-in zoom-in duration-1000">
                <img 
                 src={heroImage} 
-                alt="Eva UI Interface" 
+                alt="Businesswoman Free with Automation" 
                 className="w-full h-full object-contain drop-shadow-2xl transform transition-transform hover:scale-[1.02] duration-500"
               />
-              {/* Simulated Floating Elements if image doesn't have them baked in perfectly, but image generation should handle it */}
             </div>
           </div>
 
