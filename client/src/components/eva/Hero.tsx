@@ -10,10 +10,10 @@ export function Hero() {
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-gradient-glow-hero opacity-60 blur-3xl -z-10 pointer-events-none" />
 
       <div className="container mx-auto px-4 md:px-6 max-w-6xl">
-        <div className="grid gap-8 lg:grid-cols-2 lg:gap-10 items-center justify-between">
+        <div className="grid gap-8 lg:grid-cols-2 lg:gap-10 items-start justify-between">
           
           {/* Left Column: Content */}
-          <div className="flex flex-col justify-center space-y-8">
+          <div className="flex flex-col justify-start space-y-8 pt-4">
             <div className="space-y-6">
               <h1 className="text-4xl font-bold tracking-tight text-[#050816] sm:text-5xl xl:text-6xl text-balance leading-[1.1]">
                 O primeiro agente de IA profissional para o seu atendimento
